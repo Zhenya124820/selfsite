@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Женя — портфоліо</title>
+  <meta name="description" content="Женя з Києва: програмую, роблю сайти та ігри. Хобі, характер, плани та контакти.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Фонові кольорові плями -->
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <!-- ===== НАВІГАЦІЯ ===== -->
+  <header class="nav">
+    <a href="#home" class="logo">Женя<span>.</span></a>
+    <nav id="menu">
+      <a href="#about">Про мене</a>
+      <a href="#work">Чим займаюсь</a>
+      <a href="#hobby">Хобі</a>
+      <a href="#character">Характер</a>
+      <a href="#plans">Плани</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeBtn" class="icon-btn" aria-label="Змінити тему">☀️</button>
+      <button id="burger" class="icon-btn burger" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <span class="badge">👋 Привіт, я</span>
+        <h1>Женя <span class="grad">з Києва</span></h1>
+        <p class="role">Я <span id="typing"></span><span class="caret">|</span></p>
+        <p class="lead">Школяр, який вчиться програмувати, робить сайти та ігри й мріє відкрити бізнес, що допомагає людям.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn primary">Зв'язатися</a>
+          <a href="#about" class="btn ghost">Дізнатися більше ↓</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-ring">
+          <!-- Своє фото: заміни блок нижче на <img src="photo.jpg" alt="Женя"> -->
+          <div class="photo-placeholder">😎<small>Тут буде фото</small></div>
+        </div>
+        <div class="float f1">💻 Код</div>
+        <div class="float f2">🎮 Ігри</div>
+        <div class="float f3">⚽ Спорт</div>
+      </div>
+    </section>
+
+    <!-- ===== ПРО МЕНЕ ===== -->
+    <section id="about" class="section reveal" style="--c:#1c7ed6">
+      <h2><span class="num">01</span> Про мене</h2>
+      <div class="grid g3">
+        <article class="card">
+          <h3>🧑 Хто я</h3>
+          <p>Мене звати <b>Женя</b>. Я живу в <b>Києві</b> і навчаюсь у школі.</p>
+        </article>
+        <article class="card">
+          <h3>🎓 Навчання</h3>
+          <p>Вчусь у школі. Через рік, після <b>9 класу</b>, оберу наступний крок.</p>
+        </article>
+        <article class="card">
+          <h3>🔎 Коротко</h3>
+          <p>Програмую, граю, займаюсь спортом і люблю подорожі та природу.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== ЧИМ ЗАЙМАЮСЬ ===== -->
+    <section id="work" class="section reveal" style="--c:#f76707">
+      <h2><span class="num">02</span> Чим займаюсь</h2>
+      <div class="grid g2">
+        <article class="card">
+          <h3>🛠 Програмування</h3>
+          <p>Нещодавно почав і вже встиг зробити сайти та міні-ігри.</p>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>📊 Навички</h3>
+          <div class="skill" data-level="60"><span>HTML</span><div class="bar"><i></i></div><em>60%</em></div>
+          <div class="skill" data-level="55"><span>CSS</span><div class="bar"><i></i></div><em>55%</em></div>
+          <div class="skill" data-level="40"><span>JavaScript</span><div class="bar"><i></i></div><em>40%</em></div>
+          <div class="skill" data-level="45"><span>Ігри</span><div class="bar"><i></i></div><em>45%</em></div>
+        </article>
+      </div>
+      <article class="card wide">
+        <h3>📁 Що я вже робив</h3>
+        <div class="grid g3 inner">
+          <div class="project"><b>🛒 Сайти-магазини</b><p>Каталог товарів і сторінки для покупців.</p></div>
+          <div class="project"><b>💳 Сайти-візитки</b><p>Короткі сайти про людину чи компанію.</p></div>
+          <div class="project"><b>🎮 Міні-ігри</b><p>Невеликі ігри, які працюють у браузері.</p></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== ХОБІ ТА ІНТЕРЕСИ ===== -->
+    <section id="hobby" class="section reveal" style="--c:#2f9e44">
+      <h2><span class="num">03</span> Хобі та інтереси</h2>
+      <div class="grid g4">
+        <article class="card center"><div class="big">🎮</div><h3>Ігри</h3><p>Люблю ігри з відкритим світом, як GTA 5</p></article>
+        <article class="card center"><div class="big">⚽</div><h3>Спорт</h3><p>Тримаю себе у формі</p></article>
+        <article class="card center"><div class="big">🎬</div><h3>Фільми й серіали</h3><p>Іноді дивлюсь</p></article>
+        <article class="card center"><div class="big">🏞</div><h3>Природа</h3><p>Прогулянки та подорожі</p></article>
+      </div>
+      <article class="card wide">
+        <h3>❤️ Що мені подобається</h3>
+        <ul class="tags big-tags">
+          <li>Ігри з відкритим світом</li><li>Подорожі</li><li>Прогулянки на природі</li><li>Спорт</li><li>Створювати сайти</li><li>Допомагати людям</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ===== ХАРАКТЕР ===== -->
+    <section id="character" class="section reveal" style="--c:#1098ad">
+      <h2><span class="num">04</span> Характер і робота з людьми</h2>
+      <div class="grid g2">
+        <article class="card">
+          <h3>🧠 Мій характер</h3>
+          <ul class="list">
+            <li><b>Добрий</b>: ставлюсь до людей з повагою</li>
+            <li><b>Стресостійкий</b>: зберігаю спокій у складних ситуаціях</li>
+            <li><b>Цілеспрямований</b>: іду до своєї мети</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>🤝 Як я з людьми</h3>
+          <ul class="list">
+            <li><b>Легко спілкуюсь</b> і знаходжу спільну мову</li>
+            <li><b>Допомагаю</b>, якщо є така можливість</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== ПЛАНИ ===== -->
+    <section id="plans" class="section reveal" style="--c:#e8590c">
+      <h2><span class="num">05</span> Плани на майбутнє</h2>
+      <div class="timeline">
+        <div class="t-item"><span class="dot"></span><div><h3>Зараз</h3><p>Навчатись, розвивати навички програмування та підтримувати фізичну форму.</p></div></div>
+        <div class="t-item"><span class="dot"></span><div><h3>Через рік</h3><p>Закінчити 9 клас і обрати, де вчитись далі.</p></div></div>
+        <div class="t-item"><span class="dot"></span><div><h3>Мрія</h3><p>Відкрити власний бізнес, який допомагає людям.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ===== КОНТАКТИ ===== -->
+    <section id="contact" class="section reveal" style="--c:#1c7ed6">
+      <h2><span class="num">06</span> Де мене знайти</h2>
+      <div class="grid g2">
+        <article class="card">
+          <h3>📬 Контакти</h3>
+          <ul class="contacts">
+            <li>✈️ <a href="https://t.me/Prostojek" target="_blank" rel="noopener">Telegram: @Prostojek</a></li>
+            <li>📍 Київ, Україна</li>
+            <li>💬 Напиши мені, відповім, коли буду онлайн</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>✉️ Напиши мені</h3>
+          <form id="contactForm">
+            <input type="text" id="fName" placeholder="Твоє ім'я" required>
+            <textarea id="fMsg" rows="4" placeholder="Повідомлення" required></textarea>
+            <button type="submit" class="btn primary">Надіслати ✉️</button>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Женя · Зроблено з ❤️ на HTML, CSS і JS</p>
+    <a href="#home" class="to-top">↑ Нагору</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
